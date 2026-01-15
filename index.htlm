@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Escuela de Formulación Magistral y Ciencias de la Salud</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+      margin:0;
+      background:#f4f6f8;
+      color:#222;
+    }
+    header{
+      background:#0b3c5d;
+      color:white;
+      padding:30px 20px;
+      text-align:center;
+    }
+    header h1{
+      margin:0;
+      font-size:28px;
+    }
+    header p{
+      margin:8px 0 0;
+      font-size:16px;
+    }
+    section{
+      max-width:900px;
+      margin:30px auto;
+      background:white;
+      padding:30px;
+      border-radius:8px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+    h2{
+      color:#0b3c5d;
+      margin-top:0;
+    }
+    ul{
+      padding-left:20px;
+    }
+    .contacto{
+      background:#eef3f7;
+      padding:20px;
+      border-radius:6px;
+      margin-top:20px;
+    }
+    footer{
+      text-align:center;
+      padding:20px;
+      font-size:14px;
+      color:#666;
+    }
+    a{
+      color:#0b3c5d;
+      text-decoration:none;
+      font-weight:bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Escuela de Formulación Magistral y Ciencias de la Salud</h1>
+  <p>Dermagistral – Educación continua privada</p>
+</header>
+
+<section>
+  <h2>Presentación</h2>
+  <p>
+    La Escuela de Formulación Magistral y Ciencias de la Salud – Dermagistral
+    es una institución de educación continua privada orientada a la
+    capacitación teórico-práctica en formulación magistral, dermocosmética,
+    farmacología aplicada y tópicos en ciencias de la salud.
+  </p>
+
+  <h2>Líneas Académicas</h2>
+  <ul>
+    <li>Formulación magistral y dermocosmética</li>
+    <li>Cosmética sólida y sistemas tópicos</li>
+    <li>Farmacología aplicada a ciencias de la salud</li>
+    <li>Odontología: anestésicos, antibacterianos y antiinflamatorios</li>
+  </ul>
+
+  <h2>Modalidad</h2>
+  <p>
+    Cursos y talleres presenciales y semipresenciales, con enfoque práctico,
+    protocolos estandarizados y manuales técnicos.
+  </p>
+
+  <h2>Certificación</h2>
+  <p>
+    Se otorgan certificados de participación y/o aprovechamiento en el marco
+    de educación continua privada. No se otorgan grados académicos ni títulos
+    profesionales.
+  </p>
+
+  <div class="contacto">
+    <h2>Contacto</h2>
+    <p><strong>Director Académico:</strong> Dr. Q.F. Pedro Jacinto Hervias</p>
+    <p><strong>Teléfono / WhatsApp:</strong> 997036935</p>
+    <p>
+      <strong>Facebook:</strong>
+      <a href="https://www.facebook.com/search/top?q=dermagistral%20-%20farmacia%20y%20f%C3%B3rmulas%20magistrales" target="_blank">
+        Dermagistral - Farmacia y Fórmulas Magistrales
+      </a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2026 – Escuela de Formulación Magistral y Ciencias de la Salud – Dermagistral
+</footer>
+
+</body>
+</html>
+
